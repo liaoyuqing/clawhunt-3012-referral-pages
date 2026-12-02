@@ -1,0 +1,91 @@
+﻿command: npx vitest run --reporter=verbose
+
+ RUN  v2.1.9 E:/AI接单/Clawhunt-4/delivery/work/3012/app
+
+node.exe : stderr | src/tests/masking.test.tsx > 收款信息脱敏 > 抽屉默认展示脱敏账号，点击后可查看完整账号并再次隐藏
+At line:1 char:1
++ & "E:\node-v26/node.exe" "E:\node-v26/node_modules/npm/bin/npx-cli.js ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (stderr | src/te...点击后可查看完整账号并再次隐藏:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. Y
+ou can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/u
+pgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `
+v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/futur
+e#v7_relativesplatpath.
+
+ ✓ src/tests/masking.test.tsx > 收款信息脱敏 > 账号只保留末 4 位，其余按 4 位分组打码
+ ✓ src/tests/masking.test.tsx > 收款信息脱敏 > 户名中间字符打码，手机号中间 4 位打码
+ ✓ src/tests/masking.test.tsx > 收款信息脱敏 > 抽屉默认展示脱敏账号，点击后可查看完整账号并再次隐藏 2225ms
+ ✓ src/tests/masking.test.tsx > mock 数据契约 > 8 个渠道方、30 条报备
+ ✓ src/tests/masking.test.tsx > mock 数据契约 > 报备方类型覆盖渠道方、内部员工与合作机构
+stderr | src/tests/filters.test.tsx > 列表筛选 > 渠道方列表默认展示全部 8 条
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. Y
+ou can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/u
+pgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `
+v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/futur
+e#v7_relativesplatpath.
+
+ ✓ src/tests/filters.test.tsx > 列表筛选 > 渠道方列表默认展示全部 8 条 1288ms
+ ✓ src/tests/filters.test.tsx > 列表筛选 > 按状态筛选已驳回只剩 1 条 631ms
+ ✓ src/tests/filters.test.tsx > 列表筛选 > 按类型筛选商协会只剩 2 条 672ms
+ ✓ src/tests/filters.test.tsx > 列表筛选 > 30 天内协议到期只剩 2 条 705ms
+ ✓ src/tests/filters.test.tsx > 列表筛选 > 报备列表默认 30 条 793ms
+ ✓ src/tests/filters.test.tsx > 列表筛选 > 按状态筛选争议中只剩 3 条
+ ✓ src/tests/filters.test.tsx > 列表筛选 > 7 天内保护期到期只剩 3 条（排除已驳回与已到期）
+ ✓ src/tests/filters.test.tsx > 列表筛选 > 按报备方类型筛选内部员工只剩 2 条
+ ✓ src/tests/filters.test.tsx > 列表筛选 > 点击重置筛选恢复全部 30 条 1089ms
+stderr | src/tests/extension.test.tsx > AC1 已延长过保护期的报备，延长按钮不可用 > RP-2026-0107 的延长保护期按钮为不可用状态并给出限用提示
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. Y
+ou can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/u
+pgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `
+v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/futur
+e#v7_relativesplatpath.
+
+stderr | src/tests/permissions.test.tsx > AC3 非 channel_manager 角色看不到审核与状态变更按钮 > 渠道经理在待审核渠道方详情里能看到审核按钮
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. Y
+ou can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/u
+pgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `
+v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/futur
+e#v7_relativesplatpath.
+
+ ✓ src/tests/extension.test.tsx > AC1 已延长过保护期的报备，延长按钮不可用 > RP-2026-0107 的延长保护期按钮为不可用状态并给出限用提示 3171ms
+ ✓ src/tests/extension.test.tsx > AC1 已延长过保护期的报备，延长按钮不可用 > 两条已延长报备（rpt-007）按钮均不可用 918ms
+ ✓ src/tests/extension.test.tsx > AC1 已延长过保护期的报备，延长按钮不可用 > 两条已延长报备（rpt-012）按钮均不可用 852ms
+ ✓ src/tests/extension.test.tsx > AC1 已延长过保护期的报备，延长按钮不可用 > 未延长过的报备按钮可用，延长一次后变为不可用且保护期增加 30 天 1185ms
+ ✓ src/tests/extension.test.tsx > AC1 已延长过保护期的报备，延长按钮不可用 > 数据层兜底：同一报备连续调用两次只生效一次
+ ✓ src/tests/extension.test.tsx > AC1 已延长过保护期的报备，延长按钮不可用 > mock 数据里恰好 2 条报备延长过保护期
+ ✓ src/tests/permissions.test.tsx > AC3 非 channel_manager 角色看不到审核与状态变更按钮 > 渠道经理在待审核渠道方详情里能看到审核按钮 1914ms
+ ✓ src/tests/permissions.test.tsx > AC3 非 channel_manager 角色看不到审核与状态变更按钮 > 渠道经理在合作中渠道方详情里能看到暂停与终止按钮 1351ms
+ ✓ src/tests/permissions.test.tsx > AC3 非 channel_manager 角色看不到审核与状态变更按钮 > 对接员工在待审核渠道方详情里看不到审核按钮与状态变更按钮 514ms
+ ✓ src/tests/permissions.test.tsx > AC3 非 channel_manager 角色看不到审核与状态变更按钮 > 对接员工在合作中渠道方详情里看不到暂停与终止按钮 464ms
+ ✓ src/tests/permissions.test.tsx > AC3 非 channel_manager 角色看不到审核与状态变更按钮 > 财务角色同样看不到渠道方审核与状态变更按钮 517ms
+ ✓ src/tests/permissions.test.tsx > AC3 非 channel_manager 角色看不到审核与状态变更按钮 > 对接员工在报备详情里看不到驳回与延长保护期按钮，但保留核实权限 1050ms
+ ✓ src/tests/permissions.test.tsx > AC3 非 channel_manager 角色看不到审核与状态变更按钮 > 财务在报备详情里只有争议审批入口，没有报备驳回与延长入口 835ms
+stderr | src/tests/dispute.test.tsx > AC2 争议抽屉的双人审批进度 > 只有渠道经理已审批时，进度显示「待另一方审批」且两个角色进度都在
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. Y
+ou can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/u
+pgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `
+v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/futur
+e#v7_relativesplatpath.
+
+ ✓ src/tests/dispute.test.tsx > AC2 争议抽屉的双人审批进度 > 只有渠道经理已审批时，进度显示「待另一方审批」且两个角色进度都在 3193ms
+ ✓ src/tests/dispute.test.tsx > AC2 争议抽屉的双人审批进度 > 双方都已审批时显示「双方已审批，争议可结案」 907ms
+ ✓ src/tests/dispute.test.tsx > AC2 争议抽屉的双人审批进度 > 双方都未审批时显示「待双方审批」 905ms
+ ✓ src/tests/dispute.test.tsx > AC2 争议抽屉的双人审批进度 > 财务身份补审后，进度从「待另一方审批」变为双方已审批 1281ms
+ ✓ src/tests/dispute.test.tsx > AC2 争议抽屉的双人审批进度 > 渠道经理在争议中只能以渠道经理身份审批，看不到财务审批按钮 880ms
+ ✓ src/tests/dispute.test.tsx > AC2 争议抽屉的双人审批进度 > 已审批的角色不再看到审批按钮 458ms
+
+ Test Files  5 passed (5)
+      Tests  33 passed (33)
+   Start at  14:24:00
+   Duration  89.78s (transform 27.67s, setup 7.20s, collect 269.80s, tests 28.38s, environment 27.02s, prepare 4.08s)
+
+
+EXIT CODE: 0

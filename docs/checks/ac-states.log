@@ -1,0 +1,28 @@
+验收条款状态表（机器可读）
+数据基准日: 2026-12-02
+字段: AC | 状态项 | 期望值 | 实测值 | 证据
+AC1 | RP-2026-0107 报备详情·延长保护期按钮 | 不可用 | 不可用（元素带 t-is-disabled 类，点击无效果） | src/tests/extension.test.tsx; docs/screenshots/06-report-extend-disabled.png
+AC1 | RP-2026-0112 报备详情·延长保护期按钮 | 不可用 | 不可用（同上） | src/tests/extension.test.tsx
+AC1 | RP-2026-0103 延长一次后 | 保护期由 2026-12-20 变为 2027-01-19，按钮转为不可用 | 2027-01-19，按钮不可用 | src/tests/extension.test.tsx
+AC1 | 延长次数数据兜底 | 连续调用两次 extendCount 仍为 1 | 1 | src/tests/extension.test.tsx
+AC2 | RP-2026-0109 双人审批进度文案 | 待另一方审批（1/2 已通过） | 待另一方审批（1/2 已通过） | docs/screenshots/04-report-dispute-one-approval.png; src/tests/dispute.test.tsx
+AC2 | RP-2026-0109 渠道经理卡片 | 已通过 | 已通过（陈明 · 2026-09-29 10:30） | docs/screenshots/04-report-dispute-one-approval.png
+AC2 | RP-2026-0109 财务卡片 | 待审批 | 待审批（尚未处理） | docs/screenshots/04-report-dispute-one-approval.png
+AC2 | RP-2026-0120 双方已审批 | 双方已审批，争议可结案（2/2 已通过） | 一致 | src/tests/dispute.test.tsx
+AC2 | RP-2026-0124 双方未审批 | 待双方审批（0/2 已通过） | 一致 | src/tests/dispute.test.tsx
+AC2 | 财务补审后 | 进度变为双方已审批，财务卡片为已通过 | 一致 | src/tests/dispute.test.tsx
+AC3 | 对接员工打开 ch-003 详情 | 审核通过、驳回按钮不存在 | 两个按钮均不存在，审核区整块不渲染 | docs/screenshots/05-opsstaff-channel-no-actions.png; src/tests/permissions.test.tsx
+AC3 | 对接员工打开 ch-001 详情 | 暂停合作、终止合作按钮不存在 | 均不存在 | src/tests/permissions.test.tsx
+AC3 | 财务打开 ch-003 详情 | 审核与状态变更按钮不存在 | 均不存在 | src/tests/permissions.test.tsx
+AC3 | 渠道经理打开 ch-003 详情（正对照） | 审核通过、驳回按钮存在 | 均存在 | src/tests/permissions.test.tsx; docs/screenshots/02-channel-drawer-review.png
+AC3 | 渠道经理打开 ch-001 详情（正对照） | 暂停合作、终止合作按钮存在 | 均存在 | src/tests/permissions.test.tsx
+列表 | 渠道方默认 | 8 条 | 共 8 条 | src/tests/filters.test.tsx
+列表 | 渠道方 状态=已驳回 | 1 条 | 共 1 条 | src/tests/filters.test.tsx
+列表 | 渠道方 类型=商协会 | 2 条 | 共 2 条 | src/tests/filters.test.tsx
+列表 | 渠道方 30 天内协议到期 | 2 条 | 共 2 条 | src/tests/filters.test.tsx
+列表 | 报备默认 | 30 条 | 共 30 条 | docs/screenshots/03-reports-list.png; src/tests/filters.test.tsx
+列表 | 报备 状态=争议中 | 3 条 | 共 3 条 | src/tests/filters.test.tsx
+列表 | 报备 7 天内保护期到期 | 3 条 | 共 3 条 | src/tests/filters.test.tsx
+列表 | 报备 报备方类型=内部员工 | 2 条 | 共 2 条 | src/tests/filters.test.tsx
+脱敏 | 账号展示 | **** **** **** 4821 | 一致，点击后可切换完整账号再隐藏 | src/tests/masking.test.tsx; docs/screenshots/02-channel-drawer-review.png
+截图 | 浏览器控制台错误 | 0 | 0 | docs/checks/ui-screenshot-check.log

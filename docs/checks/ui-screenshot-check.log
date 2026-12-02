@@ -1,0 +1,41 @@
+截图核验（2026-12-02T06:18:16.289Z）
+[PASS] 01-channels-list.png | 文案「渠道方管理」 | 期望=存在 | 实测=存在
+[PASS] 01-channels-list.png | 文案「共 8 条」 | 期望=存在 | 实测=存在
+[PASS] 01-channels-list.png | 文案「协议到期日」 | 期望=存在 | 实测=存在
+[PASS] 01-channels-list.png | 文案「本年报备数」 | 期望=存在 | 实测=存在
+[PASS] 01-channels-list.png | 文案「剩余 18 天」 | 期望=存在 | 实测=存在
+[PASS] 01-channels-list.png | 截图尺寸 | 期望=宽度 > 0 | 实测=1440x926
+[PASS] 02-channel-drawer-review.png | 文案「资质材料」 | 期望=存在 | 实测=存在
+[PASS] 02-channel-drawer-review.png | 文案「律师事务所执业许可证」 | 期望=存在 | 实测=存在
+[PASS] 02-channel-drawer-review.png | 文案「审核通过」 | 期望=存在 | 实测=存在
+[PASS] 02-channel-drawer-review.png | 文案「驳回」 | 期望=存在 | 实测=存在
+[PASS] 02-channel-drawer-review.png | 文案「**** **** **** 6612」 | 期望=存在 | 实测=存在
+[PASS] 02-channel-drawer-review.png | 截图尺寸 | 期望=宽度 > 0 | 实测=1440x900
+[PASS] 03-reports-list.png | 文案「报备复核」 | 期望=存在 | 实测=存在
+[PASS] 03-reports-list.png | 文案「共 30 条」 | 期望=存在 | 实测=存在
+[PASS] 03-reports-list.png | 文案「保护期截止」 | 期望=存在 | 实测=存在
+[PASS] 03-reports-list.png | 文案「RP-2026-0109」 | 期望=存在 | 实测=存在
+[PASS] 03-reports-list.png | 截图尺寸 | 期望=宽度 > 0 | 实测=1440x2488
+[PASS] 04-report-dispute-one-approval.png | 文案「双人审批进度」 | 期望=存在 | 实测=存在
+[PASS] 04-report-dispute-one-approval.png | 文案「待另一方审批」 | 期望=存在 | 实测=存在
+[PASS] 04-report-dispute-one-approval.png | 文案「渠道经理」 | 期望=存在 | 实测=存在
+[PASS] 04-report-dispute-one-approval.png | 文案「财务」 | 期望=存在 | 实测=存在
+[PASS] 04-report-dispute-one-approval.png | 文案「1/2」 | 期望=存在 | 实测=存在
+[PASS] 04-report-dispute-one-approval.png | 截图尺寸 | 期望=宽度 > 0 | 实测=1440x900
+[PASS] 05-opsstaff-channel-no-actions.png | 文案「待审核」 | 期望=存在 | 实测=存在
+[PASS] 05-opsstaff-channel-no-actions.png | 文案「对接员工」 | 期望=存在 | 实测=存在
+[PASS] 05-opsstaff-channel-no-actions.png | 文案「审核通过」 | 期望=不存在 | 实测=不存在
+[PASS] 05-opsstaff-channel-no-actions.png | 文案「驳回」 | 期望=不存在 | 实测=不存在
+[PASS] 05-opsstaff-channel-no-actions.png | 文案「暂停合作」 | 期望=不存在 | 实测=不存在
+[PASS] 05-opsstaff-channel-no-actions.png | 文案「终止合作」 | 期望=不存在 | 实测=不存在
+[PASS] 05-opsstaff-channel-no-actions.png | 截图尺寸 | 期望=宽度 > 0 | 实测=1440x900
+[PASS] 06-report-extend-disabled.png | 文案「每单仅可延长一次」 | 期望=存在 | 实测=存在
+[PASS] 06-report-extend-disabled.png | 文案「延长保护期」 | 期望=存在 | 实测=存在
+[PASS] 06-report-extend-disabled.png | 文案「2026-12-18」 | 期望=存在 | 实测=存在
+[PASS] 06-report-extend-disabled.png | 延长保护期按钮 disabled 数量 | 期望=1 | 实测=1
+[PASS] 06-report-extend-disabled.png | 截图尺寸 | 期望=宽度 > 0 | 实测=1440x900
+[PASS] 07-finance-dispute-approve.png | 文案「以财务身份审批通过」 | 期望=存在 | 实测=存在
+[PASS] 07-finance-dispute-approve.png | 文案「延保护期」 | 期望=不存在 | 实测=不存在
+[PASS] 07-finance-dispute-approve.png | 文案「驳回报备」 | 期望=不存在 | 实测=不存在
+[PASS] 07-finance-dispute-approve.png | 截图尺寸 | 期望=宽度 > 0 | 实测=1440x900
+[PASS] browser-console | 浏览器控制台错误数 | 期望=0 | 实测=0
